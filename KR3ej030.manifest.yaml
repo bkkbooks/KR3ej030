@@ -1,0 +1,197 @@
+canonical_identifier: bkk:krp/KR3ej030/v1
+canonical_location: https://kanripo.org/bkk/KR3ej030/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 保嬰金鏡錄
+  identifiers:
+    krp: KR3ej030
+  tags:
+    kr-categories: KR3ej
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ej030.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ej030_000.yaml, hash: 'sha256:4851cba5b3979158de1a7ea2b5d88ed42bc83261e832cdf81e099e4437dcc435'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ej030_000.markers.yaml, hash: 'sha256:13f14e82cafebb70034095fd558c4b76a936153dfa60bc48f9d4db07ff37bc06'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 2008
+  label: 面部見色主症
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d3.h1s1
+    span:
+    - body
+    - 2008
+    - 4231
+  label: 治驗
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d4.h1s1
+    span:
+    - body
+    - 4231
+    - 4498
+  label: 虎口三關脈紋主症
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d5.h1s1
+    span:
+    - body
+    - 4498
+    - 13385
+  label: 十三指形生症
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d5d8
+    span:
+    - body
+    - 5439
+    - 5479
+  label: 流珠形症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d5d9
+    span:
+    - body
+    - 5479
+    - 5551
+  label: 長珠形症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d5d10
+    span:
+    - body
+    - 5551
+    - 5632
+  label: 環珠形症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d5d11
+    span:
+    - body
+    - 5632
+    - 5740
+  label: 來蛇形症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d5d12
+    span:
+    - body
+    - 5740
+    - 5819
+  label: 去蛇形症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d5d13
+    span:
+    - body
+    - 5819
+    - 5878
+  label: 弓反外形症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d5d14
+    span:
+    - body
+    - 5878
+    - 5945
+  label: 弓反里形症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d5d15
+    span:
+    - body
+    - 5945
+    - 5988
+  label: 槍形症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d5d16
+    span:
+    - body
+    - 5988
+    - 6045
+  label: 魚骨形症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d5d17
+    span:
+    - body
+    - 6045
+    - 6115
+  label: 針形症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d5d18
+    span:
+    - body
+    - 6115
+    - 6175
+  label: 水字形症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d5d19
+    span:
+    - body
+    - 6175
+    - 6274
+  label: 透關射指形症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej030_jc_000-d5d20
+    span:
+    - body
+    - 6274
+    - 13385
+  label: 透關射甲形症
+  type: section
+  level: 2
+hash: sha256:3b6c39d75cde9e75c1828d1a93192025c5fe7ffd0f44d9434e7ef3dd1d3b7117
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
