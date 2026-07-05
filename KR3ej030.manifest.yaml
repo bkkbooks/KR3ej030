@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ej030_000.yaml, hash: 'sha256:4851cba5b3979158de1a7ea2b5d88ed42bc83261e832cdf81e099e4437dcc435'}
+  - {seq: 0, filename: KR3ej030_000.yaml, hash: 'sha256:dcfbe97e83807192ff0ed3c9674d39c81fb50dbb28d2ca84f47bdb12d63439e0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ej030_000.markers.yaml, hash: 'sha256:13f14e82cafebb70034095fd558c4b76a936153dfa60bc48f9d4db07ff37bc06'}
+  - {seq: 0, role: markers, filename: assets/KR3ej030_000.markers.yaml, hash: 'sha256:55d10b58d0bdc13f5730343d9163c1a61a8dcf6d772eee06f26e13a802ffeb9d'}
 table_of_contents:
 - ref:
     seq: 0
@@ -191,7 +191,4 @@ table_of_contents:
   label: 透關射甲形症
   type: section
   level: 2
-hash: sha256:3b6c39d75cde9e75c1828d1a93192025c5fe7ffd0f44d9434e7ef3dd1d3b7117
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:abf86b7b85e3710d27f985d5f02013cf0b649c900187209d19142769ec123765
