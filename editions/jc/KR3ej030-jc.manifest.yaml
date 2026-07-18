@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ej030_000-jc.yaml, hash: 'sha256:dcfbe97e83807192ff0ed3c9674d39c81fb50dbb28d2ca84f47bdb12d63439e0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ej030_000-jc.markers.yaml, hash: 'sha256:686d73cebdba888a7f6dbf1942d92651a0b135e89ae4e633e293c0d6d961c470'}
+  - {seq: 0, role: markers, filename: assets/KR3ej030_000-jc.markers.yaml, hash: 'sha256:0b067fde3bcab320f7e055456ca3b244c958b4b8923e0576e1cc2fef3bada07b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -191,4 +191,4 @@ table_of_contents:
   label: 透關射甲形症
   type: section
   level: 2
-hash: sha256:d09c1ec41bbe4fb2216fbe6e4ad5cfe165e5f2580522ee851f4e98fda693fe2a
+hash: sha256:0fca3d3d7e23ca09b39b4558c4d0810663a1dc39bcb24b783c6e5f721f9eed45

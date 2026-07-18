@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ej030_000.yaml, hash: 'sha256:09ab623bb2281c5cd19fc6b9fd33cc9ab4f6dbc437237f9b16531abfd3bd4eb9'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ej030_000.markers.yaml, hash: 'sha256:799cbd73de59c757db40ef641256ed80b9b4b8057e09114f8c3137b0ad1193a3'}
+  - {seq: 0, role: markers, filename: assets/KR3ej030_000.markers.yaml, hash: 'sha256:859263f8a47b852df0b05fc82583beb3a39b1842b41ced651504b30040621381'}
 table_of_contents:
 - ref:
     seq: 0
@@ -191,7 +191,7 @@ table_of_contents:
   label: 透關射甲形症
   type: section
   level: 2
-hash: sha256:8f4973605e929d51a9cb0410dbd084e4090782cf209365ee66e7e8d4908611d6
+hash: sha256:8e7327872e2cb5487ffae808cec6f8943db797f1e28bba587cca2c7e7023b0ef
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
